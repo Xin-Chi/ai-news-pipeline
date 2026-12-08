@@ -6300,5 +6300,95 @@
    }
   },
   "flags": []
+ },
+ {
+  "date": "2026-12-08",
+  "updated_at": "2026-12-08 15:53",
+  "total": 15,
+  "passed": 9,
+  "flagged": 1,
+  "unverifiable": 5,
+  "error": 0,
+  "literal_suppressed": 0,
+  "by_source": {
+   "Hugging Face": {
+    "total": 1,
+    "passed": 1,
+    "flagged": 0,
+    "unverifiable": 0,
+    "error": 0
+   },
+   "NVIDIA": {
+    "total": 1,
+    "passed": 1,
+    "flagged": 0,
+    "unverifiable": 0,
+    "error": 0
+   },
+   "iThome": {
+    "total": 2,
+    "passed": 1,
+    "flagged": 1,
+    "unverifiable": 0,
+    "error": 0
+   },
+   "TechNews": {
+    "total": 1,
+    "passed": 1,
+    "flagged": 0,
+    "unverifiable": 0,
+    "error": 0
+   },
+   "INSIDE": {
+    "total": 2,
+    "passed": 2,
+    "flagged": 0,
+    "unverifiable": 0,
+    "error": 0
+   },
+   "Hacker News": {
+    "total": 5,
+    "passed": 0,
+    "flagged": 0,
+    "unverifiable": 5,
+    "error": 0
+   },
+   "Ars Technica": {
+    "total": 3,
+    "passed": 3,
+    "flagged": 0,
+    "unverifiable": 0,
+    "error": 0
+   }
+  },
+  "by_body_source": {
+   "full": {
+    "total": 10,
+    "passed": 9,
+    "flagged": 1,
+    "unverifiable": 0,
+    "error": 0
+   },
+   "title": {
+    "total": 5,
+    "passed": 0,
+    "flagged": 0,
+    "unverifiable": 5,
+    "error": 0
+   }
+  },
+  "flags": [
+   {
+    "source": "iThome",
+    "title": "綠色軟體基金會推動Green Coding Skill，讓AI程式開發代理人具備節能減碳知識",
+    "url": "https://www.ithome.com.tw/news/181116",
+    "summary": "綠色軟體基金會推動Green Coding Skill，將節能減碳指引整合至AI開發代理人，提升軟體開發效率。",
+    "body_source": "full",
+    "status": "flagged",
+    "problems": [
+     "LLM 判定沒根據:原文並未提到Green Coding Skill能提升軟體開發效率，僅強調其目的是為了提升軟體的能源效率及環境影響。"
+    ]
+   }
+  ]
  }
 ]
