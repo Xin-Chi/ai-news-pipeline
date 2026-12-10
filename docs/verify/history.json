@@ -6482,5 +6482,106 @@
    }
   },
   "flags": []
+ },
+ {
+  "date": "2026-12-10",
+  "updated_at": "2026-12-10 18:44",
+  "total": 14,
+  "passed": 7,
+  "flagged": 0,
+  "unverifiable": 5,
+  "error": 2,
+  "literal_suppressed": 0,
+  "by_source": {
+   "OpenAI Blog": {
+    "total": 2,
+    "passed": 2,
+    "flagged": 0,
+    "unverifiable": 0,
+    "error": 0
+   },
+   "Hugging Face": {
+    "total": 2,
+    "passed": 2,
+    "flagged": 0,
+    "unverifiable": 0,
+    "error": 0
+   },
+   "iThome": {
+    "total": 1,
+    "passed": 1,
+    "flagged": 0,
+    "unverifiable": 0,
+    "error": 0
+   },
+   "TechNews": {
+    "total": 1,
+    "passed": 1,
+    "flagged": 0,
+    "unverifiable": 0,
+    "error": 0
+   },
+   "INSIDE": {
+    "total": 2,
+    "passed": 1,
+    "flagged": 0,
+    "unverifiable": 0,
+    "error": 1
+   },
+   "Hacker News": {
+    "total": 5,
+    "passed": 0,
+    "flagged": 0,
+    "unverifiable": 5,
+    "error": 0
+   },
+   "Ars Technica": {
+    "total": 1,
+    "passed": 0,
+    "flagged": 0,
+    "unverifiable": 0,
+    "error": 1
+   }
+  },
+  "by_body_source": {
+   "full": {
+    "total": 9,
+    "passed": 7,
+    "flagged": 0,
+    "unverifiable": 0,
+    "error": 2
+   },
+   "title": {
+    "total": 5,
+    "passed": 0,
+    "flagged": 0,
+    "unverifiable": 5,
+    "error": 0
+   }
+  },
+  "flags": [
+   {
+    "source": "INSIDE",
+    "title": "把 AI 錄音放進耳機盒！Nothing Ear (note) ，美國售價 199 美元起，訂閱方案同步公布",
+    "url": "https://www.inside.com.tw/article/43134-nothing-ear-note-ai-recording-earbuds-case-super-mic-essential-subscription-199-usd",
+    "summary": "Nothing推出Ear (note)真無線耳機，其充電盒兼具AI錄音與轉錄功能，美國售價199美元起。",
+    "body_source": "full",
+    "status": "error",
+    "problems": [
+     "主模型與備援都失敗(主: Gemini API error 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n "
+    ]
+   },
+   {
+    "source": "Ars Technica",
+    "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+    "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+    "summary": "美國司法部起訴三人涉嫌利用空殼公司非法走私輝達晶片至中國，文字記錄顯示Alice Huang疑似擔任關鍵中間人。",
+    "body_source": "full",
+    "status": "error",
+    "problems": [
+     "主模型與備援都失敗(主: Gemini API error 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n "
+    ]
+   }
+  ]
  }
 ]
