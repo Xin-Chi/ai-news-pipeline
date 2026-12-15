@@ -6825,5 +6825,113 @@
    }
   },
   "flags": []
+ },
+ {
+  "date": "2026-12-15",
+  "updated_at": "2026-12-16 00:13",
+  "total": 19,
+  "passed": 12,
+  "flagged": 2,
+  "unverifiable": 5,
+  "error": 0,
+  "literal_suppressed": 0,
+  "by_source": {
+   "OpenAI Blog": {
+    "total": 4,
+    "passed": 3,
+    "flagged": 1,
+    "unverifiable": 0,
+    "error": 0
+   },
+   "Hugging Face": {
+    "total": 2,
+    "passed": 2,
+    "flagged": 0,
+    "unverifiable": 0,
+    "error": 0
+   },
+   "NVIDIA": {
+    "total": 1,
+    "passed": 1,
+    "flagged": 0,
+    "unverifiable": 0,
+    "error": 0
+   },
+   "iThome": {
+    "total": 2,
+    "passed": 1,
+    "flagged": 1,
+    "unverifiable": 0,
+    "error": 0
+   },
+   "TechNews": {
+    "total": 2,
+    "passed": 2,
+    "flagged": 0,
+    "unverifiable": 0,
+    "error": 0
+   },
+   "INSIDE": {
+    "total": 2,
+    "passed": 2,
+    "flagged": 0,
+    "unverifiable": 0,
+    "error": 0
+   },
+   "Hacker News": {
+    "total": 5,
+    "passed": 0,
+    "flagged": 0,
+    "unverifiable": 5,
+    "error": 0
+   },
+   "Ars Technica": {
+    "total": 1,
+    "passed": 1,
+    "flagged": 0,
+    "unverifiable": 0,
+    "error": 0
+   }
+  },
+  "by_body_source": {
+   "full": {
+    "total": 14,
+    "passed": 12,
+    "flagged": 2,
+    "unverifiable": 0,
+    "error": 0
+   },
+   "title": {
+    "total": 5,
+    "passed": 0,
+    "flagged": 0,
+    "unverifiable": 5,
+    "error": 0
+   }
+  },
+  "flags": [
+   {
+    "source": "OpenAI Blog",
+    "title": "Is insurance the answer?",
+    "url": "https://openai.com/index/is-insurance-the-answer",
+    "summary": "本文探討以保險機制取代政府監管，透過風險定價平衡前沿 AI 開發的安全性與創新。",
+    "body_source": "full",
+    "status": "flagged",
+    "problems": [
+     "LLM 判定沒根據:原文建議的是將保險機制作為政府監管與純諮詢之間的折衷方案，而非完全取代政府監管。"
+    ]
+   },
+   {
+    "source": "iThome",
+    "title": "勞動部發布職場AI應用指引，錄取、考核及解僱等重要人事決策仍宜由人員判斷",
+    "url": "https://www.ithome.com.tw/news/181348",
+    "summary": "勞動部發布AI勞動權益指引，建議企業在錄取、考核及解僱等重要人事決策上，應由人員進行最終判斷。",
+    "body_source": "full",
+    "status": "flagged",
+    "problems": [
+     "LLM 判定沒根據:原文指出對於重要人事決策是「宜」由人員判斷，而非強制性的「應」由人員判斷。"
+    ]
+   }
+  ]
  }
 ]
