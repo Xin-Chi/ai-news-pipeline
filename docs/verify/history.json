@@ -7460,5 +7460,95 @@
     ]
    }
   ]
+ },
+ {
+  "date": "2026-12-23",
+  "updated_at": "2026-12-23 10:49",
+  "total": 13,
+  "passed": 7,
+  "flagged": 1,
+  "unverifiable": 5,
+  "error": 0,
+  "literal_suppressed": 0,
+  "by_source": {
+   "OpenAI Blog": {
+    "total": 2,
+    "passed": 2,
+    "flagged": 0,
+    "unverifiable": 0,
+    "error": 0
+   },
+   "Google DeepMind": {
+    "total": 1,
+    "passed": 1,
+    "flagged": 0,
+    "unverifiable": 0,
+    "error": 0
+   },
+   "TechNews": {
+    "total": 2,
+    "passed": 1,
+    "flagged": 1,
+    "unverifiable": 0,
+    "error": 0
+   },
+   "INSIDE": {
+    "total": 2,
+    "passed": 2,
+    "flagged": 0,
+    "unverifiable": 0,
+    "error": 0
+   },
+   "Hacker News": {
+    "total": 5,
+    "passed": 0,
+    "flagged": 0,
+    "unverifiable": 5,
+    "error": 0
+   },
+   "Ars Technica": {
+    "total": 1,
+    "passed": 1,
+    "flagged": 0,
+    "unverifiable": 0,
+    "error": 0
+   }
+  },
+  "by_body_source": {
+   "full": {
+    "total": 7,
+    "passed": 7,
+    "flagged": 0,
+    "unverifiable": 0,
+    "error": 0
+   },
+   "rss": {
+    "total": 1,
+    "passed": 0,
+    "flagged": 1,
+    "unverifiable": 0,
+    "error": 0
+   },
+   "title": {
+    "total": 5,
+    "passed": 0,
+    "flagged": 0,
+    "unverifiable": 5,
+    "error": 0
+   }
+  },
+  "flags": [
+   {
+    "source": "TechNews",
+    "title": "11 月外銷訂單 1,309 億美元創高，累計前 11 月破 1 兆美元大關",
+    "url": "https://finance.technews.tw/2026/12/22/november-export-orders-exceed-130-9-billion-dollars/",
+    "summary": "受惠 AI 需求強勁，11 月外銷訂單創單月新高，累計前 11 月突破 1 兆美元。",
+    "body_source": "rss",
+    "status": "flagged",
+    "problems": [
+     "LLM 判定沒根據:原文僅提及11月單月訂單創新高，並未提及累計前11月訂單金額突破1兆美元的資訊。"
+    ]
+   }
+  ]
  }
 ]
