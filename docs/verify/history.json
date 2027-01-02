@@ -8014,5 +8014,85 @@
    }
   },
   "flags": []
+ },
+ {
+  "date": "2027-01-02",
+  "updated_at": "2027-01-02 10:52",
+  "total": 9,
+  "passed": 2,
+  "flagged": 2,
+  "unverifiable": 5,
+  "error": 0,
+  "literal_suppressed": 0,
+  "by_source": {
+   "TechNews": {
+    "total": 1,
+    "passed": 1,
+    "flagged": 0,
+    "unverifiable": 0,
+    "error": 0
+   },
+   "INSIDE": {
+    "total": 2,
+    "passed": 1,
+    "flagged": 1,
+    "unverifiable": 0,
+    "error": 0
+   },
+   "Hacker News": {
+    "total": 5,
+    "passed": 0,
+    "flagged": 0,
+    "unverifiable": 5,
+    "error": 0
+   },
+   "Ars Technica": {
+    "total": 1,
+    "passed": 0,
+    "flagged": 1,
+    "unverifiable": 0,
+    "error": 0
+   }
+  },
+  "by_body_source": {
+   "full": {
+    "total": 4,
+    "passed": 2,
+    "flagged": 2,
+    "unverifiable": 0,
+    "error": 0
+   },
+   "title": {
+    "total": 5,
+    "passed": 0,
+    "flagged": 0,
+    "unverifiable": 5,
+    "error": 0
+   }
+  },
+  "flags": [
+   {
+    "source": "INSIDE",
+    "title": "AI 下一個戰場是 CPU？SemiAnalysis 看好 AMD 2027 年稱霸，力壓 NVIDIA、Intel",
+    "url": "https://www.inside.com.tw/article/43303-semianalysis-amd-venice-cpu-outlook-2027",
+    "summary": "AI 代理需求爆發，分析師看好 AMD 新一代 CPU 將在 2027 年稱霸市場。",
+    "body_source": "full",
+    "status": "flagged",
+    "problems": [
+     "LLM 判定沒根據:原文僅提到分析師預期 AMD 的 Venice 處理器有望在競爭中超越對手，並未斷言其將在 2027 年稱霸市場。"
+    ]
+   },
+   {
+    "source": "Ars Technica",
+    "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+    "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+    "summary": "實體 AI 應用雖在 2026 年大幅擴張，但仍面臨技術限制、成本及安全法規等挑戰，發展恐趨緩。",
+    "body_source": "full",
+    "status": "flagged",
+    "problems": [
+     "LLM 判定沒根據:原文並未提及實體 AI 的發展將會趨緩，僅說明目前仍面臨技術與成本等挑戰。"
+    ]
+   }
+  ]
  }
 ]
